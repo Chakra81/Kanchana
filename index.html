@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+   
+</head>
+     
+<body >
+    
+    Name:<input type="text" name="Name"/><br/><br>
+    <label for="Phone">Phone:</label><br>
+    <input type="tel" name="Phone"/><br/><br>
+    <label for="Email">Email:</label><br>
+    <input type="email" name="Email"/><br/><br>
+    <input type="password" name="pwd" />
+    <input type="date" name="date" /> <br><br>   
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female<br><br>
+    <input type="checkbox" name="m1" />Python
+    <input type="checkbox" name="m2" />Java
+    <input type="checkbox" name="m3" />C++<br><br>
+    <input type="file" name="fileupload" accept="image/*" />
+    <input type="color" name="color" /> 
+    <input type="search" name="search" /> 
+    <textarea rows="5" cols="50" name="description"></textarea>
+    <input type="submit" value="Submit"/>
+<form action="C:\Users\Rama Krishna\Desktop\out.html" method="post" target=_blank>
+
+<fieldset>
+<legend><h1>Internship Form</h1></legend>
+
+    <table>
+<tr>
+<td>Name:</td>
+<td><input type="text" placeholder="Enter Name" required maxlength=15 pattern="[A-Za-z]{15}"   autofocus></td>
+</tr>
+
+<tr>
+<td>EMail:</td>
+<td><input type="email" placeholder="Enter Mail Id"></td>
+</tr>
+
+<tr>
+<td>Password:</td>
+<td><input type="password" placeholder="Enter Password"></td>
+</tr>
+
+<tr>
+<td>Phone Number:</td>
+<td><input type="text" value="+91 "></td>
+</tr>
+
+<tr>
+<td>Date of Birth:</td>
+<td><input type="Date" min="1997-1-1" max="2024-01-04"></td>
+</tr>
+<tr>
+<td>Gender:</td>
+<td><input type="radio" name="a">Male  
+       <input type="radio" name="a">Female</td>
+</tr>
+
+<tr>
+<td>Address:</td>
+<td><textarea rows=4 cols=35>
+</textarea></td>
+</tr>
+
+<tr>
+<td>Known Languages:</td>
+<td><input type="checkbox">Telugu
+<input type="checkbox">English
+<input type="checkbox">Hindi</td>
+</tr>
+
+<tr>
+<td>Your Qulification:</td>
+<td><input type="radio" name="q">SSC
+                <input type="radio" name="q">Inter
+                <input type="radio" name="q">UG
+		<input type="radio" name="q">PG
+</td>
+</tr>
+
+<tr>
+<td>Marks Scored:</td>
+<td><input type="number" placeholder="points" min=5 max=10></td>
+</tr>
+
+<tr></tr>
+
+<tr><td colspan="2">How many months you want to participate in our internship program?</td><tr>
+<tr>
+<td></td>
+<td>
+<select>
+<option></option>
+<option>3 Months</option>
+<option>6 Months</option>
+<option>1 Year</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Resume:</td>
+<td><input type="file" accept=".doc/*" multiple="multiple"></td>
+</tr>
+<tr>
+<td>Price</td>
+<td>
+<input type="range" min="0" max="100" step="2">
+</td>
+</tr>
+<tr>
+<td colspan="2"><button type="submit">Register</button></td>
+</tr>
+</table>
+<h3>Already Registered? <a href="#">Login Here</a></h3>
+</fieldset>
+</form>
+</body>
+</html>
